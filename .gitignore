@@ -29,3 +29,41 @@ coverage.xml
 .mypy_cache
 .pytest_cache
 .hypothesis
+
+# Additional security protection
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Telegram authentication and sessions
+*.session
+*.session-*
+*.session.*
+telegram_config.ini
+
+# Sensitive configuration
+credentials.json
+secrets.json
+config.local.json
+mcp_config.json
+
+# Private cryptographic keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Local installers
+nodejs-installer.msi
